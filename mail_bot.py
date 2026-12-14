@@ -15,7 +15,7 @@ def mailing():
         password = os.environ.get("MAIL_PASSWORD")
 
         data = {
-            "To": "boahendenis@yahoo.com",
+            "To": "boahendenis@yahoo.com", # thats my personel mail if you may??
             "From": my_mail,
             "Subject": "Scrapped Shoe From Online Store",
         }
